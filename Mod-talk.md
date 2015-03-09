@@ -1,1 +1,7 @@
-test
+**Question & Answer**: Where people can ask for help with a codepen, ask a noob question, or just get any kind of general reaction from the community with random curiosities. I do think questions should still be allowed outside of this thread, but encouraging participation may move some redundant questions from the new queue, and I think many people will find questions similar to their own, which may not be worthy of starting a new thread.
+
+**Tips & Tricks**: The opposite end of having a question, this is a "what have you learned lately?" thread. This can be anything from handling office politics, to a new jQuery plugin, to a workflow "secret" they just discovered. This kind of information exchange would make the sub intolerably messy if each had their own thread, but could prove useful if it was all compiled into a community curated list. It could also create a lot of conversations (debate) that would never otherwise happen, and could make searching for useful tips more efficient.
+This would make for a weekly rotation of Monday, Wednesday and Friday (I do not yet have clever alliterations in mind). The threads would just fall into the normal voting pattern to make way for the next stickied post.
+
+
+**Feedback Fridays**: Also, not to detract from the main topic too much, but I think language should be included in the Feedback Friday's thread to encourage people to describe their stack and technologies used as much as possible -a case study of sorts- to help others learn from the sites, instead of just providing a link and expecting a exhaustive breakdown in return.
